@@ -1,24 +1,26 @@
 #include <iostream>
+#include <string>
 using namespace std;
 int main()
 {
-    double a,b;
-    char znak;
+    
     cout<<"KALKULATOR\n";
-    while(1){
+    while(true){
+    double a,b;
+    string znak;
     cout<<"podaj pierwsza liczbe: ";
     cin>>a;
     cout<<"podaj dzialanie (+,-,*,/): ";
     cin>>znak;
     cout<<"podaj druga liczbe: ";
     cin>>b;
-    if(znak=='+')
+    if(znak=="+")
     cout<<"wynik: "<<a+b<<"\n";
-    else if(znak=='-')
+    else if(znak=="-")
     cout<<"wynik: "<<a-b<<"\n";
-    else if(znak=='*')
+    else if(znak=="*")
     cout<<"wynik: "<<a*b<<"\n";
-    else if(znak=='/' && b!=0)
+    else if(znak=="/" && b!=0)
     cout<<"wynik: "<<a/b<<"\n";
     else cout<<"podano nieprawidlowe dzialanie. \n";
     }
