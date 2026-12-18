@@ -10,7 +10,7 @@ int main()
     cin>>a;
     cout<<"podaj dzialanie (+,-,*,/): ";
     cin>>znak;
-    cout<<"podaj pierwsza liczbe: ";
+    cout<<"podaj druga liczbe: ";
     cin>>b;
     if(znak=='+')
     cout<<"wynik: "<<a+b<<"\n";
